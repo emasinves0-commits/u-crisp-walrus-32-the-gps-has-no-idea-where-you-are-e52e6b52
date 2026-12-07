@@ -22,8 +22,14 @@ function resolveOutputDir(): string {
   return "/output";
 }
 
+function countCharacters(text: string): number {
+  // Spread counts Unicode code points, matching the gate's character
+  // count for the em dash and any other multi-byte characters.
+  return [...text].length;
+}
+
 function validateEntry(text: string): void {
-  const length = [...text].length;
+  const length = countCharacters(text);
   if (length < MIN_CHARS || length > MAX_CHARS) {
     throw new Error(
       `entry length ${length} outside gate ${MIN_CHARS}..${MAX_CHARS}`,
