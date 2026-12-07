@@ -14,7 +14,7 @@ const MAX_CHARS = 200;
 // feature — roadworks — and reroutes everyone else around them. The
 // laugh is the machine-logic inversion: you are not off the map, you
 // are the obstacle on it. Chosen by GLM duels: beat the ditch/hedge
-// line 2-0 (margins 3+2) and the bakery line in head-to-head leg 1.
+// line 2-0 (margins 3+2) and the bakery line 2-0 (margins 3+2).
 const ENTRY_TEXT =
   "Good news: I have added you to the map as roadworks, so everyone else is now being routed around you.";
 

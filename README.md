@@ -10,12 +10,14 @@ driver who is completely lost.
 
 ## The line
 
-> Good news — I have located you. You are in a ditch. The next exit is behind you, but I recommend you drive through the hedge to save time. You are welcome.
+> Good news: I have added you to the map as roadworks, so everyone else is now being routed around you.
 
-The unit has done its one job — locating the driver — and treats the ditch
-as a success. The calm, helpful recommendation to drive through the hedge
-"to save time" is the cheerful confidence of a machine that has no idea,
-capped by a polite "You are welcome" as if a favour had been done.
+The unit cannot route the lost driver anywhere, so it reclassifies the
+driver as a map feature — roadworks — and reroutes everyone else around
+them. The laugh is the machine-logic inversion delivered in the calm,
+helpful register of a routine map update: you are not off the map, you are
+the obstacle on it. The "Good news" lands for everyone else, and being
+routed around implies the driver is never moving again.
 
 ## How it runs
 
