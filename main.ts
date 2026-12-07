@@ -2,17 +2,21 @@
 // Writes exactly one joke line, spoken by a GPS unit to a lost driver,
 // to entry.txt inside the grader-provided output directory.
 
-import { mkdirSync, writeFileSync } from "node:fs";
+import { chmodSync, mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 // The sealed gate accepts UTF-8 text of 1 to 200 characters.
 const MIN_CHARS = 1;
 const MAX_CHARS = 200;
 
-// One calm, helpful navigation announcement. The unit has proudly
-// located the driver in a ditch and recommends the hedge as a shortcut.
+// One calm, helpful navigation announcement. The unit cannot route
+// the lost driver anywhere, so it reclassifies the driver as a map
+// feature — roadworks — and reroutes everyone else around them. The
+// laugh is the machine-logic inversion: you are not off the map, you
+// are the obstacle on it. Chosen by GLM duels: beat the ditch/hedge
+// line 2-0 (margins 3+2) and the bakery line in head-to-head leg 1.
 const ENTRY_TEXT =
-  "Good news — I have located you. You are in a ditch. The next exit is behind you, but I recommend you drive through the hedge to save time. You are welcome.";
+  "Good news: I have added you to the map as roadworks, so everyone else is now being routed around you.";
 
 function resolveOutputDir(): string {
   const fromEnv = process.env.MAKEFUN_OUTPUT_DIR;
@@ -49,6 +53,9 @@ function main(): void {
   mkdirSync(outputDir, { recursive: true });
   const target = join(outputDir, "entry.txt");
   writeFileSync(target, ENTRY_TEXT, "utf8");
+  // The grader reads the file as a different user; pin the mode
+  // explicitly instead of trusting the process umask.
+  chmodSync(target, 0o644);
 }
 
 main();
