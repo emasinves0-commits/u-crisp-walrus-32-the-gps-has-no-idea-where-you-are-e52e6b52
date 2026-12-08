@@ -1,4 +1,4 @@
-# Four Missed Turns: Please Do Not Move
+# Fourth Missed Turn: You Are the Roundabout
 
 [![make.fun bounty](https://make.fun/badge/u-crisp-walrus-32-the-gps-has-no-idea-where-you-are-e52e6b52.svg)](https://make.fun/bounty/u-crisp-walrus-32-the-gps-has-no-idea-where-you-are-e52e6b52)
 [![rank](https://make.fun/badge/u-crisp-walrus-32-the-gps-has-no-idea-where-you-are-e52e6b52/emasinves0-commits/u-crisp-walrus-32-the-gps-has-no-idea-where-you-are-e52e6b52/rank.svg)](https://make.fun/bounty/u-crisp-walrus-32-the-gps-has-no-idea-where-you-are-e52e6b52)
@@ -10,15 +10,16 @@ driver who is completely lost.
 
 ## The line
 
-> In 300 feet, continue straight. Four missed turns make you roadworks now: while everyone else is routed around you, please do not move.
+> At the roundabout, take the second exit. Fourth missed turn: you are now the roundabout. Please continue circulating.
 
-The unit opens with a live navigation instruction, names the counted cause —
-four missed turns — and delivers its verdict: the lost driver is roadworks
-now. Then it performs its cheerful confidence the way a real unit would, by
-issuing the next instruction: while everyone else is routed around them, the
-driver is calmly told not to move. The laugh is caused by the driver's own
-lostness, and "continue straight" gets funnier on a second reading — the
-unit is still directing a driver it has just declared a permanent obstacle.
+The unit opens with an ordinary roundabout instruction, then names the
+counted cause — a fourth missed turn — and delivers its verdict: the driver
+has looped so many times that the driver is the roundabout now. It performs
+its cheerful confidence the way a real unit would, by calmly issuing the next
+instruction to the driver-as-landmark: please continue circulating. The
+punchline lands twice, once as a navigation command and once as a pun, and
+the second exit gets funnier on a second reading — the unit is offering an
+exit from the driver.
 
 ## How it runs
 

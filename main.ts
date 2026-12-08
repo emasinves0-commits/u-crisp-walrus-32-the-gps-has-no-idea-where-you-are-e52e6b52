@@ -9,17 +9,17 @@ import { join } from "node:path";
 const MIN_CHARS = 1;
 const MAX_CHARS = 200;
 
-// Revision HR2: a live navigation instruction up front, the counted
-// cause in four words — four missed turns — and the verdict those
-// turns produce: the driver is roadworks now. The final beat is a
-// direct instruction to the driver-as-obstacle: while everyone else
-// is routed around them, they are calmly told not to move. The
-// cheerful confidence is performed by directing the lost driver
-// into the consequence, and "continue straight" turns funnier on a
-// second reading — the unit is still issuing instructions to a
-// driver it has just declared a permanent obstacle.
+// Revision HR2b: the unit opens with an ordinary roundabout
+// instruction, then the counted cause lands — a fourth missed
+// turn — and the verdict follows from it: the driver has looped
+// so many times that the driver is the roundabout now. The final
+// beat keeps the unit's calm register intact by issuing the next
+// instruction to the driver-as-landmark: please continue
+// circulating. The punchline lands twice, once as a navigation
+// command and once as a pun, and it improves on a second reading
+// — the exit the unit calmly offers is an exit from the driver.
 const ENTRY_TEXT =
-  "In 300 feet, continue straight. Four missed turns make you roadworks now: while everyone else is routed around you, please do not move.";
+  "At the roundabout, take the second exit. Fourth missed turn: you are now the roundabout. Please continue circulating.";
 
 function resolveOutputDir(): string {
   const fromEnv = process.env.MAKEFUN_OUTPUT_DIR;
