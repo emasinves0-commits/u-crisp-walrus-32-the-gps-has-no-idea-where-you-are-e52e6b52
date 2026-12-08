@@ -1,6 +1,7 @@
-// The GPS Has No Idea Where You Are — make.fun entry program.
-// Writes exactly one joke line, spoken by a GPS unit to a lost driver,
-// to entry.txt inside the grader-provided output directory.
+// Fourth Missed Turn: You Are the Roundabout — make.fun entry
+// program for "The GPS Has No Idea Where You Are". Writes exactly
+// one joke line, spoken by a GPS unit to a lost driver, to
+// entry.txt inside the grader-provided output directory.
 
 import { chmodSync, mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
@@ -45,8 +46,18 @@ function validateEntry(text: string): void {
   if (text.trim().length === 0) {
     throw new Error("entry must not be only whitespace");
   }
-  if (text.includes("\n") || text.includes("\r")) {
-    throw new Error("entry must be a single spoken line");
+  // A spoken GPS line is printable text on one line: reject every
+  // control character (newlines included) while allowing the plain
+  // space separator. This is stricter than a newline check alone —
+  // tabs, carriage returns and other C0/C1 controls can never reach
+  // the output file.
+  for (const ch of text) {
+    const code = ch.codePointAt(0) ?? 0;
+    if (code < 0x20 || (code >= 0x7f && code <= 0x9f)) {
+      throw new Error(
+        `entry contains control character U+${code.toString(16).toUpperCase().padStart(4, "0")}`,
+      );
+    }
   }
 }
 
