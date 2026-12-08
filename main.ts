@@ -9,14 +9,15 @@ import { join } from "node:path";
 const MIN_CHARS = 1;
 const MAX_CHARS = 200;
 
-// One calm, helpful navigation announcement. The unit cannot route
-// the lost driver anywhere, so it reclassifies the driver as a map
-// feature — roadworks — and reroutes everyone else around them. The
-// laugh is the machine-logic inversion: you are not off the map, you
-// are the obstacle on it. Chosen by GLM duels: beat the ditch/hedge
-// line 2-0 (margins 3+2) and the bakery line 2-0 (margins 3+2).
+// Revision HR1: a live navigation instruction up front, then the
+// counted cause of the machine's verdict — four missed turns — and
+// the verdict itself: the lost driver is reclassified as roadworks
+// and everyone else is routed around them. The driver's own
+// lostness is what causes the irreversible map action, and the
+// unit performs its cheerful confidence by calmly issuing the
+// instruction first and the sentence second.
 const ENTRY_TEXT =
-  "Good news: I have added you to the map as roadworks, so everyone else is now being routed around you.";
+  "In 300 feet, continue straight. You have missed four turns, so I have added you to the map as roadworks; everyone else is now being routed around you.";
 
 function resolveOutputDir(): string {
   const fromEnv = process.env.MAKEFUN_OUTPUT_DIR;
@@ -28,7 +29,7 @@ function resolveOutputDir(): string {
 
 function countCharacters(text: string): number {
   // Spread counts Unicode code points, matching the gate's character
-  // count for the em dash and any other multi-byte characters.
+  // count for any multi-byte characters.
   return [...text].length;
 }
 

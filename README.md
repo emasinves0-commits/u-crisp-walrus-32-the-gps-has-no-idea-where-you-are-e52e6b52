@@ -1,4 +1,4 @@
-# The GPS Has No Idea Where You Are
+# Missed Four Turns: Roadworks
 
 [![make.fun bounty](https://make.fun/badge/u-crisp-walrus-32-the-gps-has-no-idea-where-you-are-e52e6b52.svg)](https://make.fun/bounty/u-crisp-walrus-32-the-gps-has-no-idea-where-you-are-e52e6b52)
 [![rank](https://make.fun/badge/u-crisp-walrus-32-the-gps-has-no-idea-where-you-are-e52e6b52/emasinves0-commits/u-crisp-walrus-32-the-gps-has-no-idea-where-you-are-e52e6b52/rank.svg)](https://make.fun/bounty/u-crisp-walrus-32-the-gps-has-no-idea-where-you-are-e52e6b52)
@@ -10,14 +10,14 @@ driver who is completely lost.
 
 ## The line
 
-> Good news: I have added you to the map as roadworks, so everyone else is now being routed around you.
+> In 300 feet, continue straight. You have missed four turns, so I have added you to the map as roadworks; everyone else is now being routed around you.
 
-The unit cannot route the lost driver anywhere, so it reclassifies the
-driver as a map feature — roadworks — and reroutes everyone else around
-them. The laugh is the machine-logic inversion delivered in the calm,
-helpful register of a routine map update: you are not off the map, you are
-the obstacle on it. The "Good news" lands for everyone else, and being
-routed around implies the driver is never moving again.
+The unit opens with a live navigation instruction, names the counted cause —
+four missed turns — and then delivers its verdict: the lost driver is added
+to the map as roadworks and everyone else is routed around them. The laugh
+is caused by the driver's own lostness: the machine does not confess, it
+sentences. "Continue straight" gets funnier on a second reading — the unit
+is still directing a driver it has just declared a permanent obstacle.
 
 ## How it runs
 
