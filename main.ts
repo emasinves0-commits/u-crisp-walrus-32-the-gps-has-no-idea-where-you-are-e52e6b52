@@ -9,15 +9,17 @@ import { join } from "node:path";
 const MIN_CHARS = 1;
 const MAX_CHARS = 200;
 
-// Revision HR1: a live navigation instruction up front, then the
-// counted cause of the machine's verdict — four missed turns — and
-// the verdict itself: the lost driver is reclassified as roadworks
-// and everyone else is routed around them. The driver's own
-// lostness is what causes the irreversible map action, and the
-// unit performs its cheerful confidence by calmly issuing the
-// instruction first and the sentence second.
+// Revision HR2: a live navigation instruction up front, the counted
+// cause in four words — four missed turns — and the verdict those
+// turns produce: the driver is roadworks now. The final beat is a
+// direct instruction to the driver-as-obstacle: while everyone else
+// is routed around them, they are calmly told not to move. The
+// cheerful confidence is performed by directing the lost driver
+// into the consequence, and "continue straight" turns funnier on a
+// second reading — the unit is still issuing instructions to a
+// driver it has just declared a permanent obstacle.
 const ENTRY_TEXT =
-  "In 300 feet, continue straight. You have missed four turns, so I have added you to the map as roadworks; everyone else is now being routed around you.";
+  "In 300 feet, continue straight. Four missed turns make you roadworks now: while everyone else is routed around you, please do not move.";
 
 function resolveOutputDir(): string {
   const fromEnv = process.env.MAKEFUN_OUTPUT_DIR;
